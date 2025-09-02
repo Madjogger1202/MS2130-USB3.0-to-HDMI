@@ -1,4 +1,4 @@
-45836195879388207
+45839709005198562
 AHT20
 AHT20
 AHT20-1
@@ -17,6 +17,13 @@ Audio_Module
 Reverb_BTDR-1V
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
 audio belton reverb
+0
+7
+7
+BCT2057ELTAJ
+BCT2057ELTAJ
+
+
 0
 7
 7
@@ -172465,6 +172472,13 @@ Potentiometer vertical vishay
 0
 3
 3
+RClamp0524PATCT
+RClamp0524PATCT
+SLP2510P8
+TVS Diode (Uni-directional)
+0
+10
+10
 RF
 Skyworks_SKY13575_639LF
 http://www.skyworksinc.com/uploads/documents/SKY13575_639LF_203270D.pdf

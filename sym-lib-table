@@ -1,4 +1,6 @@
 (sym_lib_table
   (version 7)
   (lib (name "MS2130")(type "KiCad")(uri "${KIPRJMOD}/MS2130.kicad_sym")(options "")(descr ""))
+  (lib (name "BCT2057ELTAJ")(type "KiCad")(uri "${KIPRJMOD}/BCT2057ELTAJ.kicad_sym")(options "")(descr ""))
+  (lib (name "RCLAMP0524PATCT")(type "KiCad")(uri "${KIPRJMOD}/Library/RCLAMP0524PATCT.kicad_sym")(options "")(descr ""))
 )
